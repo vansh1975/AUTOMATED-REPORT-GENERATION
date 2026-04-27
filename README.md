@@ -59,3 +59,8 @@ Your final deliverable—the **Python Script** and the **Sample Report**—is a 
 By completing this in a Jupyter Notebook, you have documented the logic of how the raw data becomes a finished product. This is essentially building a "Report Bot." In the real world, such a script could be scheduled to run every Friday at 5:00 PM, pulling the latest sales figures, analyzing them, and emailing a PDF summary to a manager—all without any human intervention. 
 
 This task proves you can handle the "end-to-end" lifecycle of data: fetching it, cleaning it, analyzing it, and finally, presenting it in a format that is ready for the boardroom.
+
+
+
+*Output*
+<img width="705" height="741" alt="Image" src="https://github.com/user-attachments/assets/d4925137-ea5e-441a-9588-d96168220426" />
