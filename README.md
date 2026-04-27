@@ -56,7 +56,7 @@ This task demonstrates your ability to bridge the gap between **Data Science** a
 ## 4. Deliverables and Real-World Impact
 Your final deliverable—the **Python Script** and the **Sample Report**—is a "proof of concept" for business process automation. 
 
-By completing this in a Jupyter Notebook, you have documented the logic of how the raw data becomes a finished product. This is essentially building a "Report Bot." In the real world, such a script could be scheduled to run every Friday at 5:00 PM, pulling the latest sales figures, analyzing them, and emailing a PDF summary to a manager—all without any human intervention. 
+By completing this in a Jupyter Notebook, I have documented the logic of how the raw data becomes a finished product. This is essentially building a "Report Bot." In the real world, such a script could be scheduled to run every Friday at 5:00 PM, pulling the latest sales figures, analyzing them, and emailing a PDF summary to a manager—all without any human intervention. 
 
 This task proves you can handle the "end-to-end" lifecycle of data: fetching it, cleaning it, analyzing it, and finally, presenting it in a format that is ready for the boardroom.
 
